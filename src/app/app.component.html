@@ -1,0 +1,266 @@
+<!-- Particles Background -->
+<div id="particles-js"></div>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="logo">Port<span>folio.</span></div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions" style="margin-left: auto; display: flex; align-items: center;">
+        <a href="assets/VannuraSwamy_SoftwareEngineer_DotNet_Angular.docx" download class="btn secondary-btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">
+            <i class="fas fa-download"></i> Resume
+        </a>
+    </div>
+    <div class="hamburger">
+        <i class="fas fa-bars"></i>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h2 class="subtitle">Hello, I'm</h2>
+        <h1 class="title">H. Vannura Swamy</h1>
+        <p class="description">Software developer with experience in Angular, AngularJS, and ASP.NET MVC, seeking to contribute to product development through clean code, problem-solving, and continuous learning.</p>
+        <div class="cta-buttons">
+            <a href="#projects" class="btn primary-btn">View My Work <i class="fas fa-arrow-right"></i></a>
+            <a href="assets/VannuraSwamy_SoftwareEngineer_DotNet_Angular.docx" download class="btn secondary-btn"><i class="fas fa-file-word"></i> Download Resume</a>
+        </div>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/vannura-swamy-96779a21b/" target="_blank" title="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/Vannuraswamy" target="_blank" title="GitHub Profile"><i class="fab fa-github"></i></a>
+            <a href="mailto:hvswamy539@gmail.com" title="Email Me"><i class="fas fa-envelope"></i></a>
+        </div>
+    </div>
+    <div class="hero-visual" #tiltEl>
+        <div class="profile-container">
+            <div class="abstract-blob"></div>
+            <img src="assets/Vannuraswamy.jpg" alt="Vannura Swamy" class="profile-img">
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="container">
+        <div class="about-card" #tiltEl>
+            <div class="card-inner">
+                <h3>Who am I?</h3>
+                <p>I am a Software Engineer based in Andhra Pradesh, India. I specialize in Full Stack Development with a focus on Frontend technologies like Angular and Backend with .NET Core. I enjoy solving logical problems and exploring new web technologies.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-num">3.5+</span>
+                        <span class="stat-label">Years Exp.</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Agile/Scrum</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">B.Tech</span>
+                        <span class="stat-label">Computer Science</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section (Highly Visual) -->
+<section id="skills" class="skills">
+    <h2 class="section-title">My <span>Expertise</span></h2>
+    <div class="container skills-container">
+        <!-- Radar Chart Container -->
+        <div class="skills-chart-wrapper">
+            <canvas id="skillsRadarChart"></canvas>
+        </div>
+        
+        <!-- Animated Progress Bars -->
+        <div class="skills-bars">
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span>Angular / AngularJS</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress-bar-wrap">
+                    <div class="progress-bar" [style.width]="'90%'"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span>C# / ASP.NET MVC / .NET Core</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress-bar-wrap">
+                    <div class="progress-bar" [style.width]="'85%'"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span>HTML / CSS / JavaScript</span>
+                    <span>95%</span>
+                </div>
+                <div class="progress-bar-wrap">
+                    <div class="progress-bar" [style.width]="'95%'"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-info">
+                    <span>SQL Server</span>
+                    <span>80%</span>
+                </div>
+                <div class="progress-bar-wrap">
+                    <div class="progress-bar" [style.width]="'80%'"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Timeline/Experience Section -->
+<section id="experience" class="experience">
+    <h2 class="section-title">My <span>Journey</span></h2>
+    <div class="container timeline">
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <div class="date">Sept 2022 - Present</div>
+                <h3>Software Engineer</h3>
+                <h4>Infinite Computer Solutions | Visakhapatnam, India</h4>
+                <p>Developed responsive UI components using AngularJS and integrated them with ASP.NET MVC Web APIs. Delivered Agile user stories and debugged full-stack issues.</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <div class="date">Graduation</div>
+                <h3>B.Tech in Computer Science and Engineering</h3>
+                <h4>A.M. Reddy Memorial College of Engineering and Technology</h4>
+                <p>Graduated with 70%. Focused on core computer science principles and software development practices.</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <div class="date">Pre-University</div>
+                <h3>Intermediate</h3>
+                <h4>APPSWRE Kalasamudram</h4>
+                <p>Completed with 82%. Built a strong foundation in mathematics and sciences.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+    <div class="container projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+            <div class="project-img-wrapper">
+                <div class="placeholder-img c1">ATS System</div>
+                <div class="project-overlay">
+                    <a href="#" class="view-btn"><i class="fas fa-info-circle"></i> View Details</a>
+                </div>
+            </div>
+            <div class="project-info">
+                <h3>BrassRing (ATS)</h3>
+                <p>An Applicant Tracking System where I developed Partial Apply and Quick Apply features, improving application flow efficiency.</p>
+                <div class="tech-stack">
+                    <span>AngularJS</span>
+                    <span>ASP.NET MVC</span>
+                    <span>SQL Server</span>
+                </div>
+            </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card">
+            <div class="project-img-wrapper">
+                <div class="placeholder-img c2">Compliance Mod</div>
+                <div class="project-overlay">
+                    <a href="#" class="view-btn"><i class="fas fa-info-circle"></i> View Details</a>
+                </div>
+            </div>
+            <div class="project-info">
+                <h3>Cookie Consent Management</h3>
+                <p>Implemented robust cookie consent features to handle user preferences and support strict data privacy compliance.</p>
+                <div class="tech-stack">
+                    <span>JavaScript</span>
+                    <span>AngularJS</span>
+                    <span>C#</span>
+                </div>
+            </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card">
+            <div class="project-img-wrapper">
+                <div class="placeholder-img c3">Backend DB</div>
+                <div class="project-overlay">
+                    <a href="#" class="view-btn"><i class="fas fa-info-circle"></i> View Details</a>
+                </div>
+            </div>
+            <div class="project-info">
+                <h3>SQL Server Optimization</h3>
+                <p>Collaborated on backend development, including SQL Server stored procedures, to support new and complex business requirements.</p>
+                <div class="tech-stack">
+                    <span>SQL Server</span>
+                    <span>T-SQL</span>
+                    <span>.NET Web API</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Let's <span>Connect</span></h2>
+    <div class="container contact-container">
+        <div class="contact-info">
+            <h3>Ready to start your next project?</h3>
+            <p>I'm always open to discussing product design work, software engineering roles, or partnership opportunities. Feel free to connect with me.</p>
+            <div class="info-item">
+                <i class="fab fa-linkedin"></i>
+                <a href="https://www.linkedin.com/in/vannura-swamy-96779a21b/" target="_blank">H. Vannura Swamy</a>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 7330668387</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:hvswamy539@gmail.com">hvswamy539@gmail.com</a>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Andhra Pradesh, India</span>
+            </div>
+        </div>
+        <form class="contact-form">
+            <div class="input-group">
+                <input type="text" required>
+                <label>Your Name</label>
+            </div>
+            <div class="input-group">
+                <input type="email" required>
+                <label>Your Email</label>
+            </div>
+            <div class="input-group">
+                <textarea required></textarea>
+                <label>Your Message</label>
+            </div>
+            <button type="submit" class="btn primary-btn submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2024 H. Vannura Swamy. All rights reserved.</p>
+</footer>
